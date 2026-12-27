@@ -1,15 +1,15 @@
 {
     "MANUFACTURER": "Google",
-    "MODEL": "Pixel 9a",
-    "FINGERPRINT": "google/tegu_beta/tegu:CANARY/ZP11.261120.006/17159518:user/release-keys",
+    "MODEL": "Pixel 10a",
+    "FINGERPRINT": "google/stallion_beta/stallion:CANARY/ZP11.261120.006/17159518:user/release-keys",
     "BRAND": "google",
-    "PRODUCT": "tegu_beta",
-    "DEVICE": "tegu",
+    "PRODUCT": "stallion_beta",
+    "DEVICE": "stallion",
     "ID": "ZP11.261120.006",
     "VERSION.INCREMENTAL": "17159518",
     "VERSION.RELEASE": "17",
     "VERSION.SECURITY_PATCH": "2026-12-05",
-    "VERSION.DEVICE_INITIAL_SDK_INT": "35",
+    "VERSION.DEVICE_INITIAL_SDK_INT": "36",
     "TYPE": "user",
     "TAGS": "release-keys"
 }
