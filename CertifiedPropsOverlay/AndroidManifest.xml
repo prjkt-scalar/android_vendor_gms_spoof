@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="org.p404.android.certifiedprops.overlay">
+    package="org.scalar.certifiedprops.overlay">
 
     <application android:hasCode="false"/>
 
